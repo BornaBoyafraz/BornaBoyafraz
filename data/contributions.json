@@ -1,17 +1,17 @@
 {
- "refreshed": "2026-12-10T07:54:32Z",
+ "refreshed": "2026-12-11T00:59:51Z",
  "user": "BornaBoyafraz",
- "total": 1837,
+ "total": 1838,
  "best": {
   "date": "2026-08-23",
   "count": 56
  },
- "streak_current": 146,
+ "streak_current": 147,
  "streak_current_start": "2026-07-18",
- "streak_current_end": "2026-12-10",
- "streak_longest": 146,
+ "streak_current_end": "2026-12-11",
+ "streak_longest": 147,
  "streak_longest_start": "2026-07-18",
- "streak_longest_end": "2026-12-10",
+ "streak_longest_end": "2026-12-11",
  "months": {
   "2025-12": 0,
   "2026-01": 0,
@@ -25,7 +25,7 @@
   "2026-09": 201,
   "2026-10": 170,
   "2026-11": 111,
-  "2026-12": 20
+  "2026-12": 21
  },
  "days": [
   {
@@ -1870,6 +1870,11 @@
   },
   {
    "date": "2026-12-10",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-11",
    "count": 1,
    "level": 1
   }
