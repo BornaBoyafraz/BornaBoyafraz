@@ -35,7 +35,7 @@
 
 Developer and builder based in **Toronto**, currently part of **The Knowledge Society (TKS)**.
 
-I ship real projects end-to-end across **AI/ML**, **full-stack web**, and **game development** — from an ML classifier that detects prompt-injection attacks on LLMs, to a safety-first route planner built on Toronto open data, to open-world games in **Unreal Engine 5**.
+I ship real projects end-to-end across **AI/ML**, **full-stack web**, and **game development** — from a small ML classifier that flags prompt-injection text, to a walking map of Toronto with police open data, to open-world games in **Unreal Engine 5**.
 
 - 🧠 Building at the intersection of **LLM systems, ML, and product**
 - 🛠️ Comfortable across **Python, TypeScript, Java, C#, C++**
@@ -80,9 +80,9 @@ Honest snapshot — what I'm actively **building** and **learning**, not claimin
 
 | Domain | Level | Where it shows up |
 | :-- | :-- | :-- |
-| **LLM Safety / Prompt-Injection** | Building | `Antigen` — ML classifier vs. adversarial LLM inputs |
-| **LLM Systems & Inference** | Building | `DRAKE` — LLVM-backed compiler for LLM reasoning |
-| **ML for Software / Code Risk** | Building | `CodePulse` — predicts bug-prone files from git history |
+| **LLM Safety / Prompt-Injection** | Building | `Antigen` — small ML classifier for prompt-injection text |
+| **LLM Systems & Inference** | Building | `DRAKE` — small LLVM-backed compiler for one LLM decode step |
+| **ML for Software / Code Risk** | Building | `CodePulse` — scores files by risk from git history |
 | **AI Agents & Retrieval** | Building | `AI-Search-Agent` — research + summarization agent |
 | **Core ML Foundations** | Learning | Studying ML theory, math, and modeling from the ground up |
 
@@ -94,24 +94,24 @@ Honest snapshot — what I'm actively **building** and **learning**, not claimin
 <summary><b>🧬 Antigen — Prompt-Injection Detection for LLMs</b></summary>
 <br/>
 
-An ML classifier that detects prompt-injection attacks in LLM / agent inputs, benchmarked against real-world adversarial data from **Gray Swan Arena**.
+A small ML classifier that flags prompt-injection text in LLM / agent inputs and shows which clues it used.
 
 | | |
 | :-- | :-- |
 | **Stack** | Python · Machine Learning |
 | **Domain** | LLM security · adversarial robustness |
-| **Data** | Real-world adversarial prompts (Gray Swan Arena) |
+| **Data** | 322 examples made for this project, not real attacks |
 | **Repository** | [BornaBoyafraz/Antigen](https://github.com/BornaBoyafraz/Antigen) |
 
-Focused on the defensive side of LLM safety — turning messy adversarial inputs into a signal a system can actually act on.
+A learning project on the defensive side of LLM safety. The README says what it misses.
 
 </details>
 
 <details>
-<summary><b>⚙️ DRAKE — A Compiler for How Language Models Think</b></summary>
+<summary><b>⚙️ DRAKE — A Small Compiler for a Language Model's Decode Step</b></summary>
 <br/>
 
-A tiny smart compiler that watches how a language model "thinks" step by step, then builds faster shortcuts for it on the fly — using real **LLVM** compiler tech under the hood.
+A small compiler, written from scratch to learn, that watches the sizes in a decode step, groups them into buckets and picks a plan for each. The bucket choice is compiled with real **LLVM**. No speed-up has been measured yet.
 
 | | |
 | :-- | :-- |
@@ -119,7 +119,7 @@ A tiny smart compiler that watches how a language model "thinks" step by step, t
 | **Domain** | LLM systems · compilers · inference optimization |
 | **Repository** | [BornaBoyafraz/DRAKE](https://github.com/BornaBoyafraz/DRAKE---) |
 
-Where classic compiler engineering meets modern model behavior — optimizing the reasoning path instead of just the code.
+101 tests check that its graph changes do not change the results.
 
 </details>
 
@@ -140,23 +140,21 @@ Built to fix a real problem I felt myself — scattered deadlines and applicatio
 </details>
 
 <details>
-<summary><b>🛡️ SafeWalk — Route Planning Optimized for Safety</b></summary>
+<summary><b>🗺️ SafeWalk — Walking Routes and an Incident Map</b></summary>
 <br/>
 
-A walking route planner that optimizes for **safety instead of speed**. Built for Toronto using Toronto Police incident data, city streetlight coverage, and community reports.
+Shows the fastest walking route in Toronto next to a second, different route, over a heatmap of reported incidents. The heatmap does not change the routes.
 
 | | |
 | :-- | :-- |
 | **Stack** | TypeScript |
 | **Domain** | Geospatial · public-safety data |
-| **Data** | Toronto Police incidents · streetlight coverage · community reports |
+| **Data** | Toronto Police open data (70,275 incidents) |
 | **Repository** | [BornaBoyafraz/Safe-Walk](https://github.com/BornaBoyafraz/Safe-Walk) |
-
-> Google Maps shows you the fastest route — SafeWalk shows you the one you'd actually take home at night.
 
 </details>
 
-**More real work** — [CodePulse](https://github.com/BornaBoyafraz/CodePulse) (AI bug-risk predictor) · [q-neo](https://github.com/BornaBoyafraz/q-neo) (hackathon **Top 10**) · [DebtGuard](https://github.com/BornaBoyafraz/DebtGuard) (AI debt-decision assistant) · [GTAVI](https://github.com/BornaBoyafraz/GTAVI) (open-world game, Unreal Engine 5) · a set of polished **Pygame** arcade games.
+**More real work** — [CodePulse](https://github.com/BornaBoyafraz/CodePulse) (file risk scores from git history) · [q-neo](https://github.com/BornaBoyafraz/q-neo) (hackathon **Top 10**) · [DebtGuard](https://github.com/BornaBoyafraz/DebtGuard) (AI debt-decision assistant) · [GTAVI](https://github.com/BornaBoyafraz/GTAVI) (open-world game, Unreal Engine 5) · a set of polished **Pygame** arcade games.
 
 ---
 
@@ -193,7 +191,7 @@ Selected member of TKS — an innovation program for ambitious students working 
 
 | Recognition | Details |
 | :-- | :-- |
-| 🥇 **Hackathon — Top 10** | `q-neo` — AI valuation platform (computer vision + valuation engine); team placed Top 10 |
+| 🥇 **Hackathon — Top 10** | `q-neo` — prototype page and demo for deciding to sell, repair, reuse or recycle an item; team placed Top 10 |
 | 🎓 **The Knowledge Society (TKS)** | Selected member of the innovation program — Toronto |
 
 </div>
