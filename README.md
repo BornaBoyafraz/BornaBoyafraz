@@ -169,7 +169,7 @@ Shows the fastest walking route in Toronto next to a second, different route, ov
 Selected member of TKS — an innovation program for ambitious students working on real-world problems. Building projects across AI/ML, full-stack, and game development with a focus on shipping end-to-end.
 
 - 🔬 Researching and building at the intersection of LLM safety, ML systems, and product engineering
-- 🚀 Shipping projects from concept to production — Antigen, DRAKE, SafeWalk, OpportunityOS
+- 🚀 Taking projects from an idea to something that runs — Antigen, DRAKE, SafeWalk, OpportunityOS
 - 🤝 Collaborating with other builders on hackathons and open-source projects
 - 🎮 Solo developing open-world games in Unreal Engine 5
 
